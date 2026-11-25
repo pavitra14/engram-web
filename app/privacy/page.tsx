@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd, breadcrumbLd, pageMeta } from "@/lib/seo";
-import { CONTACT_EMAIL, ISSUES_URL, LEGAL_EFFECTIVE } from "@/lib/site";
+import { CONTACT_EMAIL, ISSUES_URL, PRIVACY_EFFECTIVE } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
   title: "Privacy Policy",
@@ -16,7 +16,7 @@ export default function Privacy() {
       <JsonLd data={breadcrumbLd("Privacy Policy", "/privacy")} />
       <h1>Privacy Policy</h1>
       <p className="updated">
-        Effective {LEGAL_EFFECTIVE}. Applies to Engram for Android, version 0.8 and later, and to this website.
+        Effective {PRIVACY_EFFECTIVE}. Applies to Engram for Android, version 0.8 and later, and to this website.
       </p>
 
       <div className="summary">
@@ -53,6 +53,10 @@ export default function Privacy() {
         </li>
         <li>Everything you capture is stored in the app&apos;s private storage on your phone.</li>
         <li>You need no account. Without one, none of your notes, recordings, photos or files leave the phone.</li>
+        <li>
+          <strong>Hearing about new versions is your choice too.</strong> Engram asks whether it may check once a day for a
+          newer version. The check carries nothing of yours, and you can change your answer in Settings.
+        </li>
         <li>The app makes a few network requests that carry none of your content. They are listed below.</li>
         <li>
           If you choose to sign in to Engram Cloud (currently switched off for everyone), the items listed under
@@ -117,6 +121,7 @@ export default function Privacy() {
           <tbody>
             <tr><td>Each time the app starts</td><td>Engram&apos;s server (Supabase, Mumbai region)</td><td>A request for which unfinished features are switched on. It includes no account or device id.</td></tr>
             <tr><td>Once a day, only if you said yes to usage counts</td><td>Engram&apos;s server (Supabase, Mumbai region)</td><td>A finished day&apos;s anonymous feature counts, three rough ranges and the app version. No id and no content. See <a href="#usage">Usage counts</a>.</td></tr>
+            <tr><td>Once a day when you open the app, only if you said yes to hearing about new versions, or when you tap &ldquo;Check now&rdquo;</td><td>Installed from Google Play: the Play Store app on your phone, which asks Google Play. Installed another way: GitHub (api.github.com)</td><td>A request for the list of Engram&apos;s releases (GitHub), or Play&apos;s own update check. No id and no content. Updating through Play is done by Google Play; Engram downloads nothing itself.</td></tr>
             <tr><td>Only if you turn on &ldquo;Understand meaning&rdquo; or download the Ask model</td><td>Hugging Face (models published by Software Mansion)</td><td>A download of the language model. The library&apos;s usage reporting is switched off.</td></tr>
             <tr><td>Only if you turn on translation</td><td>Google ML Kit</td><td>A download of the language pack for each language.</td></tr>
             <tr><td>Only if you install the offline speech pack</td><td>Android, through Google&apos;s speech services</td><td>Handled by Android, not by Engram.</td></tr>

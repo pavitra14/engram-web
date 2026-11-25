@@ -16,6 +16,8 @@ export const DESCRIPTION =
 
 export const LEGAL_EFFECTIVE = "18 November 2026";
 export const LEGAL_EFFECTIVE_ISO = "2026-11-18";
+/** The privacy policy changed on its own when the app learned to check for new versions (0.10). */
+export const PRIVACY_EFFECTIVE = "25 November 2026";
 
 /**
  * IndexNow key (Bing, Yandex, Naver, Seznam and others). It is public by
