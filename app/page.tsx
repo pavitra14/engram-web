@@ -26,6 +26,10 @@ const FAQ: { q: string; a: string }[] = [
     a: "Not yet. Engram is Android only for now (Android 7 or newer, 64-bit). It's designed to come to iPhone later.",
   },
   {
+    q: "Can I keep notes in folders?",
+    a: "If you like. Notebooks let you keep notes in places you choose, like Work or Recipes, and show one notebook at a time on Today. You never have to: notes with no notebook stay in Inbox, and groups still form by themselves across everything.",
+  },
+  {
     q: "Where are my notes stored?",
     a: "On your phone, in the app's private storage. There's no account and your notes are never uploaded. You can make a backup file whenever you like and keep it wherever you want.",
   },
@@ -34,8 +38,8 @@ const FAQ: { q: string; a: string }[] = [
     a: "No. Capturing, voice notes, search, reminders and groups all work offline. The only downloads are optional extras you switch on yourself, like the model that links thoughts by meaning or a translation language pack.",
   },
   {
-    q: "Why isn't it on the Play Store?",
-    a: "During the beta, Engram is installed straight from its official GitHub releases page. Download the APK file there and open it on your phone.",
+    q: "Is it on the Play Store?",
+    a: "Engram is in testing on Google Play and will open to everyone there soon. Until then, install it straight from its official GitHub releases page: download the APK file and open it on your phone.",
   },
   {
     q: "What does beta mean for me?",
@@ -70,7 +74,11 @@ export default async function Home() {
         "Save ideas from the share sheet, voice, widget or Quick Settings tile",
         "Voice notes transcribed on the phone",
         "Automatic linking and grouping by meaning",
-        "Reminders from plain words",
+        "Reminders from plain words, in English, Hindi and Hinglish",
+        "Tags, filters and full-text search",
+        "Optional notebooks",
+        "Six themes, including true black, and a choice of note fonts",
+        "An optional evening nudge",
         "Works offline, no account, notes stay on your phone",
       ],
       publisher: { "@id": `${SITE_URL}/#org` },
@@ -110,7 +118,7 @@ export default async function Home() {
             </h1>
             <p className="lead">
               Engram is a second brain for your phone. Save any idea in one step, by talking, typing or sharing from any
-              app, and it sorts itself. No folders. No account. Your notes never leave your phone.
+              app, and it sorts itself. No folders to sort. No account. Your notes never leave your phone.
             </p>
             <div className="hero-ctas">
               <a className="btn btn-primary" href={release.url} rel="noopener">
@@ -261,7 +269,7 @@ export default async function Home() {
                 languages. Every link tells you why it&apos;s there.
               </p>
             </div>
-            <Phone light="note" dark="thought-black" alt="A note linked to another note that shares no words with it" />
+            <Phone light="note" alt="A note linked to another note that shares no words with it" />
           </div>
 
           <div className="feature flip">
@@ -307,12 +315,82 @@ export default async function Home() {
               <p className="eyebrow">Calm by design</p>
               <h3>No feed. No streak guilt. No noise.</h3>
               <p>
-                Your words come first, set in a big, easy-to-read type. A true-black theme for night that&apos;s easy on
-                your eyes and your battery. An app lock if you want one. A 30-day trash with undo, because everyone
+                Your words come first, set in a big, easy-to-read type. Six themes, including a true-black one for night
+                that&apos;s easy on your eyes and your battery. An app lock if you want one. A 30-day trash with undo, because everyone
                 deletes the wrong thing.
               </p>
             </div>
-            <Phone light="thought" dark="thought-black" alt="A single thought, shown large with its links and group" />
+            <Phone light="thought" alt="A single note, shown large with its reminder, notebook, group and links" />
+          </div>
+        </div>
+      </section>
+
+
+      {/* ---------- Make it yours (0.12) ---------- */}
+      <section id="yours">
+        <div className="wrap">
+          <p className="eyebrow">New in 0.12</p>
+          <h2 className="h2">Make it yours.</h2>
+          <p className="lead">Pick the look, the type and the places your notes live. Or leave every default alone; it all still sorts itself.</p>
+          <div className="steps">
+            <div className="step">
+              <h3>Six themes</h3>
+              <p>
+                Light, Sepia, High contrast, Dark, true-black Black and Midnight, each with your choice of accent. Or follow
+                your phone, and pick which dark theme comes out at night.
+              </p>
+              <Phone light="home-sepia" dark="home-midnight" alt="Today in the Sepia theme, and in Midnight when your phone is dark" small />
+            </div>
+            <div className="step">
+              <h3>Notebooks, if you like</h3>
+              <p>
+                Keep notes in places like Work or Recipes, and show one at a time on Today. Capture while you&apos;re in one and
+                it lands there. Everything else stays in Inbox.
+              </p>
+              <Phone light="notebooks" alt="Today filtered to one notebook, with chips for All, Inbox and each notebook" small />
+            </div>
+            <div className="step">
+              <h3>Your font, your evening</h3>
+              <p>
+                Read your notes in Inter, Source Sans 3, IBM Plex Sans, Newsreader or your phone&apos;s own font. Turn on a
+                gentle evening nudge that offers one small idea prompt on days you saved nothing.
+              </p>
+              <Phone light="settings-look" alt="Settings: themes drawn in their own colours, accents and the note font picker" small />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ---------- And the rest ---------- */}
+      <section id="more">
+        <div className="wrap">
+          <p className="eyebrow">And everything else</p>
+          <h2 className="h2">Small things that save you time every day.</h2>
+          <div className="ways">
+            <div className="way">
+              <h3>Tags and a real search</h3>
+              <p>Tap a tag to see every note with it. Filter search by tag, date or to-do, and save the searches you repeat.</p>
+            </div>
+            <div className="way">
+              <h3>Many notes at once</h3>
+              <p>Hold a note, tick more, and delete, pin, tag or move them together. One Undo brings a batch back.</p>
+            </div>
+            <div className="way">
+              <h3>Voice that waits for you</h3>
+              <p>Pause a recording and carry on later. A call coming in pauses it instead of recording silence.</p>
+            </div>
+            <div className="way">
+              <h3>Reminders in Hindi and Hinglish</h3>
+              <p>&ldquo;kal subah 9 baje bank jaana hai&rdquo; sets a reminder, in Latin letters or Devanagari.</p>
+            </div>
+            <div className="way">
+              <h3>Key points</h3>
+              <p>A long note shows up to three of your own sentences that carry its main idea. Nothing is written for you.</p>
+            </div>
+            <div className="way">
+              <h3>Share, duplicate, export</h3>
+              <p>Send a note or its picture anywhere, as text or a Markdown file other note apps open.</p>
+            </div>
           </div>
         </div>
       </section>
