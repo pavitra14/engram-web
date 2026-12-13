@@ -132,7 +132,15 @@ export default function Terms() {
         Sections 3, 8 and 9 continue to apply after that.
       </p>
 
-      <h2 id="contact">11. Contact</h2>
+      <h2 id="law">11. Governing law</h2>
+      <p>
+        These terms, and any dispute about Engram, Engram Cloud or this website, are governed by the laws of India, without
+        regard to its rules on conflict of laws. The courts at Jabalpur, Madhya Pradesh, India have jurisdiction over any
+        dispute. If you use Engram as a consumer, this does not take away the protection of the mandatory laws of the
+        country where you live, or your right to bring a claim in its courts.
+      </p>
+
+      <h2 id="contact">12. Contact</h2>
       <p>
         Questions about these terms: email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> or open an issue at{" "}
         <a href={ISSUES_URL} rel="noopener">github.com/pavitra14/engram/issues</a>.

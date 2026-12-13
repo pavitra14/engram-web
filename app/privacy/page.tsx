@@ -333,6 +333,13 @@ export default function Privacy() {
         it here and in METRICS.md before the version that sends it.
       </p>
 
+      <h2 id="law">Governing law</h2>
+      <p>
+        This policy is governed by the laws of India, as set out in the{" "}
+        <Link href="/terms#law">Governing law section of our Terms of Use</Link>. Nothing in it takes away rights that
+        the data protection law of the place where you live gives you.
+      </p>
+
       <h2 id="contact">Contact</h2>
       <p>
         Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>, or open an issue at{" "}
