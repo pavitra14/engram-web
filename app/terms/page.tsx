@@ -40,9 +40,8 @@ export default function Terms() {
           responsible for data you lose without one.
         </li>
         <li>
-          Builds are distributed from the project&apos;s{" "}
-          <a href={RELEASES_URL} rel="noopener">GitHub Releases page</a> and are signed with a development key. Install
-          Engram only from there.
+          Builds are distributed through Google Play and the project&apos;s{" "}
+          <a href={RELEASES_URL} rel="noopener">GitHub Releases page</a>. Install Engram only from one of these.
         </li>
         <li>Moving to a new build may sometimes need a backup, a reinstall and a restore. The release notes will say so.</li>
         <li>
@@ -94,7 +93,8 @@ export default function Terms() {
 
       <h2 id="code">6. The app and its code</h2>
       <p>
-        You may install Engram from the official GitHub Releases page and use it for your own personal purposes. The{" "}
+        You may install Engram from Google Play or the official GitHub Releases page and use it for your own personal
+        purposes. The{" "}
         <a href={REPO_URL} rel="noopener">source code</a> is published so anyone can read how Engram works, but it is{" "}
         <strong>not open source</strong>: all rights are reserved, as set out in the LICENSE file in the repository.
         Without written permission you may not copy, modify, redistribute or reuse the code or the app, or use the name

@@ -14,10 +14,10 @@ export const TAGLINE = "Catch the thought before the next notification does.";
 export const DESCRIPTION =
   "Engram is a free second brain for your Android phone. Save any idea in one step by voice, typing or sharing from any app, and it organises itself. No account, no ads, and your notes never leave your phone.";
 
-export const LEGAL_EFFECTIVE = "18 November 2026";
-export const LEGAL_EFFECTIVE_ISO = "2026-11-18";
-/** The privacy policy changed on its own when the app learned to check for new versions (0.10). */
-export const PRIVACY_EFFECTIVE = "25 November 2026";
+export const LEGAL_EFFECTIVE = "13 December 2026";
+export const LEGAL_EFFECTIVE_ISO = "2026-12-13";
+/** The privacy policy changed on its own for 0.14: encryption on the phone and the backup to the Google account. */
+export const PRIVACY_EFFECTIVE = "13 December 2026";
 
 /**
  * IndexNow key (Bing, Yandex, Naver, Seznam and others). It is public by
