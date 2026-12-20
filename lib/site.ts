@@ -16,8 +16,8 @@ export const DESCRIPTION =
 
 export const LEGAL_EFFECTIVE = "13 December 2026";
 export const LEGAL_EFFECTIVE_ISO = "2026-12-13";
-/** The privacy policy changed on its own for 0.14: encryption on the phone and the backup to the Google account. */
-export const PRIVACY_EFFECTIVE = "13 December 2026";
+/** The privacy policy changes on its own: 0.14 added encryption on the phone and the Google account backup; 0.16 encrypts pictures inside a note. */
+export const PRIVACY_EFFECTIVE = "20 December 2026";
 
 /**
  * IndexNow key (Bing, Yandex, Naver, Seznam and others). It is public by
