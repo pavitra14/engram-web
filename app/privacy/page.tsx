@@ -17,7 +17,8 @@ export default function Privacy() {
       <h1>Privacy Policy</h1>
       <p className="updated">
         Effective {PRIVACY_EFFECTIVE}. Applies to Engram for Android, version 0.8 and later, and to this website. Updated
-        for version 0.14 and later: encryption on the phone and the backup to your Google account.
+        for version 0.16: pictures placed inside a note are now encrypted too. Version 0.14 added encryption on the phone
+        and the backup to your Google account.
       </p>
 
       <div className="summary">
@@ -102,8 +103,8 @@ export default function Privacy() {
         key anywhere else, and we never see it.
       </p>
       <p>
-        What is not encrypted yet: pictures placed inside a note&apos;s text, which the editor reads directly, and backup
-        files you export (see below). Encryption protects the files if someone copies them off the phone. Anyone who can
+        What is not encrypted yet: pictures placed inside a note&apos;s text before version 0.16 (pictures placed there
+        since are encrypted), and backup files you export (see below). Encryption protects the files if someone copies them off the phone. Anyone who can
         use your unlocked phone can still open Engram, so use the app lock if that matters to you.
       </p>
       <p>
