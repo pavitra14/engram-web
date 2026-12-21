@@ -12,7 +12,7 @@ Next.js (App Router). Every page is rendered on the server, so search engines an
 
 | Path | What |
 |---|---|
-| `/` | Landing page: the attention problem, how it works, a try-it demo, features, "Make it yours" (themes, notebooks, fonts, nudge), everything else, habits, privacy, beta + bug reports, FAQ |
+| `/` | Landing page: the attention problem, how it works, a try-it demo, features, "Make it yours" (themes, notebooks, fonts, nudge), everything else, habits, privacy, get it + bug reports, FAQ |
 | `/privacy` | Privacy Policy (app + website) |
 | `/terms` | Terms of Use |
 | `/contact` | Contact: contact@engrm.app and GitHub issues |

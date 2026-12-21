@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 import { DESCRIPTION, NEW_ISSUE_URL, PLAY_URL, REPO_URL, SITE_URL, getLatestRelease } from "@/lib/site";
 import { JsonLd, organizationLd, pageMeta, websiteLd } from "@/lib/seo";
 
-// Re-render on the server at most once an hour so the beta version stays current.
+// Re-render on the server at most once an hour so the version shown stays current.
 export const revalidate = 3600;
 
 export const metadata: Metadata = pageMeta({
@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMeta({
 const FAQ: { q: string; a: string }[] = [
   {
     q: "Is Engram free?",
-    a: "Yes. No subscription, no ads, no in-app purchases. Engram is free while it's in beta.",
+    a: "Yes. No subscription, no ads, no in-app purchases.",
   },
   {
     q: "Is there an iPhone version?",
@@ -43,8 +43,8 @@ const FAQ: { q: string; a: string }[] = [
     a: "Yes. Engram is on Google Play: search for Engram or use the Get it on Google Play button on this page, and Play keeps it up to date. If you'd rather not use Play, the same app is on its official GitHub releases page as an APK file you can install yourself.",
   },
   {
-    q: "What does beta mean for me?",
-    a: "Engram is ready for daily use, but it's still young, so you might hit a bug. Keep a backup (Settings, Back up) and tell us when something breaks. Your report helps everyone.",
+    q: "What if something breaks?",
+    a: "Engram is ready for daily use and new versions come often, so now and then you might hit a bug. Keep a backup (Settings, Back up) and tell us when something breaks. Your report helps everyone.",
   },
   {
     q: "How do I report a bug or ask for a feature?",
@@ -113,7 +113,7 @@ export default async function Home() {
         <div className="wrap hero-grid">
           <div>
             <a className="pill" href={release.url} rel="noopener">
-              <span className="dot" /> Free beta for Android{release.label ? ` · ${release.label}` : ""}
+              <span className="dot" /> Free for Android{release.label ? ` · ${release.label}` : ""}
             </a>
             <h1>
               Catch the thought before the next <em>notification</em> does.
@@ -465,16 +465,16 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* ---------- Beta ---------- */}
-      <section id="beta">
+      {/* ---------- Get it ---------- */}
+      <section id="get">
         <div className="wrap">
           <div className="beta">
             <div>
-              <p className="eyebrow">Now in beta{release.label ? ` · ${release.label}` : ""}</p>
-              <h2 className="h2">It&apos;s in beta. Come break it.</h2>
+              <p className="eyebrow">Now on Google Play{release.label ? ` · ${release.label}` : ""}</p>
+              <h2 className="h2">Get it free. Tell us what to fix.</h2>
               <p className="lead">
-                Engram is free and ready for everyday use, but it&apos;s young, so you might find rough edges. Keep a backup,
-                and when something breaks, tell us on GitHub. Every bug you report makes Engram better for everyone.
+                Engram is free and ready for everyday use, and new versions come often. Keep a backup, and when something
+                breaks, tell us on GitHub. Every bug you report makes Engram better for everyone.
               </p>
               <div className="btns">
                 <PlayBadge />

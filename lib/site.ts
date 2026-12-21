@@ -16,8 +16,8 @@ export const TAGLINE = "Catch the thought before the next notification does.";
 export const DESCRIPTION =
   "Engram is a free second brain for your Android phone. Save any idea in one step by voice, typing or sharing from any app, and it organises itself. No account, no ads, and your notes never leave your phone.";
 
-export const LEGAL_EFFECTIVE = "13 December 2026";
-export const LEGAL_EFFECTIVE_ISO = "2026-12-13";
+export const LEGAL_EFFECTIVE = "21 December 2026";
+export const LEGAL_EFFECTIVE_ISO = "2026-12-21";
 /** The privacy policy changes on its own: 0.14 added encryption on the phone and the Google account backup; 0.16 encrypts pictures inside a note. */
 export const PRIVACY_EFFECTIVE = "20 December 2026";
 

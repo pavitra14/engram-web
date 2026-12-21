@@ -28,7 +28,7 @@ export default async function OG() {
             engram<span style={{ color: "#1F3FBF" }}>.</span>
           </div>
           <div style={{ display: "flex", border: "2px solid #D5D8D2", background: "#fff", borderRadius: 999, padding: "10px 26px", fontSize: 26, color: "#5A5F66" }}>
-            Free beta for Android
+            Free for Android
           </div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", fontFamily: "Newsreader", fontSize: 96, lineHeight: 1.0, letterSpacing: -3 }}>

@@ -32,8 +32,11 @@ export default function Terms() {
         <Link href="/privacy">Privacy Policy</Link>, which is part of these terms.
       </p>
 
-      <h2 id="beta">2. Beta software</h2>
-      <p>Engram is in beta (version 0.x). It may have bugs, features may change or be removed, and it may lose data.</p>
+      <h2 id="early">2. Software in active development</h2>
+      <p>
+        Engram is in active development (version 0.x). It may have bugs, features may change or be removed, and it may
+        lose data.
+      </p>
       <ul>
         <li>
           <strong>Keep your own backups.</strong> Use Settings, Back up, and keep the file somewhere safe. We are not
@@ -70,7 +73,7 @@ export default function Terms() {
       </ul>
       <p>
         We may suspend an account that breaks these terms or puts the service or other people at risk. Engram Cloud is
-        free while in beta. We may change it, limit it or end it. If we plan to end it, we will try to give notice in the
+        free for now. We may change it, limit it or end it. If we plan to end it, we will try to give notice in the
         app or on the releases page so you can keep using your notes on the phone, which never depend on the cloud.
       </p>
 

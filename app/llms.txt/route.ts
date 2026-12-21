@@ -8,7 +8,7 @@ export function GET() {
 
 > ${DESCRIPTION}
 
-Engram is a local-first "second brain" app for Android (7.0+, 64-bit). It is free, has no ads, needs no account, and keeps notes on the phone. It is in public beta and installs from Google Play; the same app is also published as an APK on GitHub Releases.
+Engram is a local-first "second brain" app for Android (7.0+, 64-bit). It is free, has no ads, needs no account, and keeps notes on the phone. It installs from Google Play; the same app is also published as an APK on GitHub Releases.
 
 ## What it does
 - Capture in one step: share sheet from any app, voice notes transcribed on the phone, quick text, home-screen widgets, a Quick Settings tile, photos and document scans (text in pictures becomes searchable, English and Hindi).
