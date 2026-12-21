@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd, breadcrumbLd, pageMeta } from "@/lib/seo";
-import { CONTACT_EMAIL, ISSUES_URL, LEGAL_EFFECTIVE, REPO_URL, RELEASES_URL } from "@/lib/site";
+import { CONTACT_EMAIL, ISSUES_URL, LEGAL_EFFECTIVE, PLAY_URL, REPO_URL, RELEASES_URL } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
   title: "Terms of Use",
@@ -40,7 +40,7 @@ export default function Terms() {
           responsible for data you lose without one.
         </li>
         <li>
-          Builds are distributed through Google Play and the project&apos;s{" "}
+          Builds are distributed through <a href={PLAY_URL} rel="noopener">Google Play</a> and the project&apos;s{" "}
           <a href={RELEASES_URL} rel="noopener">GitHub Releases page</a>. Install Engram only from one of these.
         </li>
         <li>Moving to a new build may sometimes need a backup, a reinstall and a restore. The release notes will say so.</li>

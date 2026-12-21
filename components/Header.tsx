@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { RELEASES_URL } from "@/lib/site";
+import { PLAY_URL } from "@/lib/site";
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -24,7 +24,7 @@ export default function Header() {
           <Link className="link" href="/#features">Features</Link>
           <Link className="link" href="/#habits">Tips</Link>
           <Link className="link" href="/#faq">FAQ</Link>
-          <a className="btn btn-sm" href={RELEASES_URL} rel="noopener">
+          <a className="btn btn-sm" href={PLAY_URL} rel="noopener">
             Get the app
           </a>
         </nav>
