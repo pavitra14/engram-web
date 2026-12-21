@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CONTACT_EMAIL, NEW_ISSUE_URL, RELEASES_URL, REPO_URL } from "@/lib/site";
+import { CONTACT_EMAIL, NEW_ISSUE_URL, PLAY_URL, RELEASES_URL, REPO_URL } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -15,7 +15,8 @@ export default function Footer() {
           <nav aria-label="Footer">
             <div>
               <b>App</b>
-              <a href={RELEASES_URL} rel="noopener">Download (beta)</a>
+              <a href={PLAY_URL} rel="noopener">Get it on Google Play</a>
+              <a href={RELEASES_URL} rel="noopener">Download the APK</a>
               <a href={NEW_ISSUE_URL} rel="noopener">Report a bug</a>
               <a href={REPO_URL} rel="noopener">GitHub</a>
             </div>
@@ -34,6 +35,7 @@ export default function Footer() {
         <div className="base">
           <span>© {new Date().getFullYear()} Engram. All rights reserved.</span>
           <span>No ads. Your notes never leave your phone.</span>
+          <span>Google Play and the Google Play logo are trademarks of Google LLC.</span>
         </div>
       </div>
     </footer>

@@ -2,6 +2,8 @@ export const REPO_URL = "https://github.com/pavitra14/engram";
 export const RELEASES_URL = `${REPO_URL}/releases/latest`;
 export const ISSUES_URL = `${REPO_URL}/issues`;
 export const NEW_ISSUE_URL = `${REPO_URL}/issues/new`;
+/** Engram's Google Play listing (package dev.pavitra.engram), the main way to install. */
+export const PLAY_URL = "https://play.google.com/store/apps/details?id=dev.pavitra.engram";
 export const CONTACT_EMAIL = "contact@engrm.app";
 
 export const SITE_URL = (process.env.SITE_URL || "https://engrm.app").replace(/\/$/, "");

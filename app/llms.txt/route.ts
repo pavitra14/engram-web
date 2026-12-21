@@ -1,4 +1,4 @@
-import { CONTACT_EMAIL, DESCRIPTION, NEW_ISSUE_URL, RELEASES_URL, REPO_URL, SITE_URL } from "@/lib/site";
+import { CONTACT_EMAIL, DESCRIPTION, NEW_ISSUE_URL, PLAY_URL, RELEASES_URL, REPO_URL, SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
 
@@ -8,7 +8,7 @@ export function GET() {
 
 > ${DESCRIPTION}
 
-Engram is a local-first "second brain" app for Android (7.0+, 64-bit). It is free, has no ads, needs no account, and keeps notes on the phone. It is in public beta and installs from GitHub Releases; a Google Play listing is in testing.
+Engram is a local-first "second brain" app for Android (7.0+, 64-bit). It is free, has no ads, needs no account, and keeps notes on the phone. It is in public beta and installs from Google Play; the same app is also published as an APK on GitHub Releases.
 
 ## What it does
 - Capture in one step: share sheet from any app, voice notes transcribed on the phone, quick text, home-screen widgets, a Quick Settings tile, photos and document scans (text in pictures becomes searchable, English and Hindi).
@@ -20,7 +20,8 @@ Engram is a local-first "second brain" app for Android (7.0+, 64-bit). It is fre
 - Private: no tracking, notes never leave the phone, works offline, backups only when the user makes them. Optional anonymous daily usage counts, only if the user says yes.
 
 ## Links
-- [Download the latest release](${RELEASES_URL})
+- [Get it on Google Play](${PLAY_URL})
+- [Download the APK from GitHub Releases](${RELEASES_URL})
 - [Report a bug](${NEW_ISSUE_URL})
 - [Source code (all rights reserved)](${REPO_URL})
 - [Privacy Policy](${SITE_URL}/privacy)

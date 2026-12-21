@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 const REPO = "https://github.com/pavitra14/engram";
+const PLAY = "https://play.google.com/store/apps/details?id=dev.pavitra.engram";
 
 const nextConfig: NextConfig = {
   // Coolify runs the Docker image; standalone output keeps it small.
@@ -19,7 +20,9 @@ const nextConfig: NextConfig = {
         destination: "https://engrm.app/:path*",
         permanent: true,
       },
-      { source: "/download", destination: `${REPO}/releases/latest`, permanent: false },
+      { source: "/download", destination: PLAY, permanent: false },
+      { source: "/play", destination: PLAY, permanent: false },
+      { source: "/apk", destination: `${REPO}/releases/latest`, permanent: false },
       { source: "/bugs", destination: `${REPO}/issues/new`, permanent: false },
       { source: "/github", destination: REPO, permanent: false },
       { source: "/privacy-policy", destination: "/privacy", permanent: true },

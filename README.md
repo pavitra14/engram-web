@@ -16,7 +16,8 @@ Next.js (App Router). Every page is rendered on the server, so search engines an
 | `/privacy` | Privacy Policy (app + website) |
 | `/terms` | Terms of Use |
 | `/contact` | Contact: contact@engrm.app and GitHub issues |
-| `/download` | Redirect to the latest GitHub release |
+| `/download`, `/play` | Redirect to Engram on Google Play |
+| `/apk` | Redirect to the latest GitHub release (the APK) |
 | `/bugs` | Redirect to a new GitHub issue |
 | `/tnc`, `/privacy-policy`, `/terms-and-conditions` | Permanent redirects to the legal pages |
 | `/sitemap.xml`, `/robots.txt`, `/opengraph-image`, `/manifest.webmanifest`, `/llms.txt`, `/indexnow.txt` | SEO, social cards, AI summaries, IndexNow key |

@@ -1,9 +1,10 @@
 import Link from "next/link";
 import Phone from "@/components/Phone";
 import CaptureDemo from "@/components/CaptureDemo";
-import { Arrow, Bug, Camera, Check, Clip, Download, Lock, Mic, Pen, Share, Tile, Widget } from "@/components/icons";
+import PlayBadge from "@/components/PlayBadge";
+import { Arrow, Bug, Camera, Check, Clip, Lock, Mic, Pen, Share, Tile, Widget } from "@/components/icons";
 import type { Metadata } from "next";
-import { DESCRIPTION, NEW_ISSUE_URL, REPO_URL, SITE_URL, getLatestRelease } from "@/lib/site";
+import { DESCRIPTION, NEW_ISSUE_URL, PLAY_URL, REPO_URL, SITE_URL, getLatestRelease } from "@/lib/site";
 import { JsonLd, organizationLd, pageMeta, websiteLd } from "@/lib/seo";
 
 // Re-render on the server at most once an hour so the beta version stays current.
@@ -39,7 +40,7 @@ const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Is it on the Play Store?",
-    a: "Engram is in testing on Google Play and will open to everyone there soon. Until then, install it straight from its official GitHub releases page: download the APK file and open it on your phone.",
+    a: "Yes. Engram is on Google Play: search for Engram or use the Get it on Google Play button on this page, and Play keeps it up to date. If you'd rather not use Play, the same app is on its official GitHub releases page as an APK file you can install yourself.",
   },
   {
     q: "What does beta mean for me?",
@@ -86,9 +87,10 @@ export default async function Home() {
       operatingSystem: "Android 7.0 or later",
       description: DESCRIPTION,
       ...(release.tag ? { softwareVersion: release.tag.replace(/^v/, "") } : {}),
-      downloadUrl: release.url,
+      downloadUrl: PLAY_URL,
+      installUrl: PLAY_URL,
       url: SITE_URL,
-      sameAs: [REPO_URL],
+      sameAs: [PLAY_URL, REPO_URL],
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
     },
     {
@@ -121,14 +123,15 @@ export default async function Home() {
               app, and it sorts itself. No folders to sort. No account. Your notes never leave your phone.
             </p>
             <div className="hero-ctas">
-              <a className="btn btn-primary" href={release.url} rel="noopener">
-                <Download /> Download for Android
-              </a>
+              <PlayBadge />
               <Link className="btn" href="#how">
                 See how it works
               </Link>
             </div>
-            <p className="hero-note">Free · no ads · Android 7+ · works offline</p>
+            <p className="hero-note">
+              Free · no ads · Android 7+ · works offline · or{" "}
+              <a href={release.url} rel="noopener">get the APK on GitHub</a>
+            </p>
           </div>
           <div className="hero-visual">
             <Phone
@@ -474,16 +477,15 @@ export default async function Home() {
                 and when something breaks, tell us on GitHub. Every bug you report makes Engram better for everyone.
               </p>
               <div className="btns">
-                <a className="btn btn-primary" href={release.url} rel="noopener">
-                  <Download /> Get the latest release
-                </a>
+                <PlayBadge />
                 <a className="btn" href={NEW_ISSUE_URL} rel="noopener">
                   <Bug /> Report a bug
                 </a>
               </div>
               <p className="small">
                 Coming from version 0.6 or older? The new version installs beside the old one. Read the{" "}
-                <a href={release.url} rel="noopener">release notes</a> to move your notes across.
+                <a href={release.url} rel="noopener">release notes</a> to move your notes across. Prefer not to use
+                Google Play? <a href={release.url} rel="noopener">Download the APK from GitHub</a> instead.
               </p>
             </div>
             <div>
@@ -491,20 +493,17 @@ export default async function Home() {
               <ol className="install">
                 <li>
                   <div>
-                    <b>Open the latest release on your Android phone</b>
-                    <span>It&apos;s on GitHub, Engram&apos;s official home during the beta.</span>
+                    <b>Open Engram on Google Play</b>
+                    <span>
+                      Tap the <a href={PLAY_URL} rel="noopener">Get it on Google Play</a> button on your Android phone, or
+                      search Play for Engram.
+                    </span>
                   </div>
                 </li>
                 <li>
                   <div>
-                    <b>Download the engram APK file</b>
-                    <span>Look under &ldquo;Assets&rdquo; at the bottom of the release.</span>
-                  </div>
-                </li>
-                <li>
-                  <div>
-                    <b>Open it and allow the install</b>
-                    <span>Android asks once, because it&apos;s not from the Play Store.</span>
+                    <b>Tap Install</b>
+                    <span>It&apos;s free, and Play keeps it up to date for you.</span>
                   </div>
                 </li>
                 <li>
@@ -546,9 +545,7 @@ export default async function Home() {
           <h2>Stop losing your best ideas to the scroll.</h2>
           <p className="lead">Free, private, and ready on your phone in about a minute.</p>
           <div className="hero-ctas">
-            <a className="btn btn-primary" href={release.url} rel="noopener">
-              <Download /> Download for Android
-            </a>
+            <PlayBadge />
             <a className="btn" href={REPO_URL} rel="noopener">
               View on GitHub <Arrow />
             </a>
