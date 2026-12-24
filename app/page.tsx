@@ -52,7 +52,7 @@ const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Is Engram open source?",
-    a: "The code is public so anyone can see how it works and check the privacy promises, but it isn't open source: all rights are reserved.",
+    a: "Yes. The app's code is on GitHub under the Apache License 2.0, so anyone can check the privacy promises, change it and share it, as long as shared copies keep the credit to its developer. The Engram name, logo and icons are not included.",
   },
 ];
 
