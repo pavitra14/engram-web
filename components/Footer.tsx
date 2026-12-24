@@ -33,7 +33,9 @@ export default function Footer() {
           </nav>
         </div>
         <div className="base">
-          <span>© {new Date().getFullYear()} Engram. All rights reserved.</span>
+          <span>
+            © {new Date().getFullYear()} Engram. The app is <a href={REPO_URL} rel="noopener">open source</a>.
+          </span>
           <span>No ads. Your notes never leave your phone.</span>
           <span>Google Play and the Google Play logo are trademarks of Google LLC.</span>
         </div>

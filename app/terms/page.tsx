@@ -96,12 +96,12 @@ export default function Terms() {
 
       <h2 id="code">6. The app and its code</h2>
       <p>
-        You may install Engram from Google Play or the official GitHub Releases page and use it for your own personal
-        purposes. The{" "}
-        <a href={REPO_URL} rel="noopener">source code</a> is published so anyone can read how Engram works, but it is{" "}
-        <strong>not open source</strong>: all rights are reserved, as set out in the LICENSE file in the repository.
-        Without written permission you may not copy, modify, redistribute or reuse the code or the app, or use the name
-        &ldquo;Engram&rdquo; or its logo.
+        You may install Engram from Google Play or the official GitHub Releases page and use it free of charge. The{" "}
+        <a href={REPO_URL} rel="noopener">source code</a> is <strong>open source</strong> under the Apache License 2.0,
+        as set out in the LICENSE file in the repository. That licence decides what you may do with the code, including
+        copying, changing and sharing it, and nothing in these terms limits the rights it gives you. It does not cover
+        the name &ldquo;Engram&rdquo;, its logo or its icons: if you publish your own version, give it its own name and
+        icon.
       </p>
 
       <h2 id="website">7. This website</h2>

@@ -23,7 +23,7 @@ Engram is a local-first "second brain" app for Android (7.0+, 64-bit). It is fre
 - [Get it on Google Play](${PLAY_URL})
 - [Download the APK from GitHub Releases](${RELEASES_URL})
 - [Report a bug](${NEW_ISSUE_URL})
-- [Source code (all rights reserved)](${REPO_URL})
+- [Source code (open source, Apache License 2.0)](${REPO_URL})
 - [Privacy Policy](${SITE_URL}/privacy)
 - [Terms of Use](${SITE_URL}/terms)
 - [Contact](${SITE_URL}/contact): ${CONTACT_EMAIL}

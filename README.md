@@ -73,4 +73,4 @@ Fonts are self-hosted from `@fontsource`. The only third-party script is Google 
 
 ## License
 
-All rights reserved, the same as the app.
+This website's code: all rights reserved. The app itself is open source under the Apache License 2.0; see [pavitra14/engram](https://github.com/pavitra14/engram#license).
