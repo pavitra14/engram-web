@@ -17,8 +17,8 @@ export default function Privacy() {
       <h1>Privacy Policy</h1>
       <p className="updated">
         Effective {PRIVACY_EFFECTIVE}. Applies to Engram for Android, version 0.8 and later, and to this website. Updated
-        for version 0.16: pictures placed inside a note are now encrypted too. Version 0.14 added encryption on the phone
-        and the backup to your Google account.
+        for version 0.17: reporting a problem by email, the note widget, and older pictures inside notes are now
+        encrypted. Version 0.14 added encryption on the phone and the backup to your Google account.
       </p>
 
       <div className="summary">
@@ -103,8 +103,11 @@ export default function Privacy() {
         key anywhere else, and we never see it.
       </p>
       <p>
-        What is not encrypted yet: pictures placed inside a note&apos;s text before version 0.16 (pictures placed there
-        since are encrypted), and backup files you export (see below). Encryption protects the files if someone copies them off the phone. Anyone who can
+        Pictures placed inside a note&apos;s text before version 0.16 are encrypted the first time you open version 0.17.
+        What is not encrypted yet: the picture of each widget on your home screen, and backup files you export (see
+        below). Android draws a widget from a picture, so whatever a widget shows, including a note you choose for it, is
+        kept as a picture in Engram&apos;s private storage until the widget is redrawn or removed. With app lock on, the
+        note or notebook widget shows none of your words. Encryption protects the files if someone copies them off the phone. Anyone who can
         use your unlocked phone can still open Engram, so use the app lock if that matters to you.
       </p>
       <p>
@@ -192,6 +195,12 @@ export default function Privacy() {
       <p>
         <strong>Opening links and files.</strong> When you open a web link or a file from a note, it opens in another
         app, under that app&apos;s terms.
+      </p>
+      <p>
+        <strong>Report a problem</strong> (in Settings, and on the screen shown when something goes wrong) opens an email
+        in your own mail app, with your Engram and Android versions already written in. The error screen adds the
+        technical details it shows you. Nothing is sent until you send it, and you can change or delete any line first.{" "}
+        <strong>Rate Engram</strong> opens Engram&apos;s page on Google Play.
       </p>
 
       <h2 id="usage">Usage counts (only if you say yes)</h2>
